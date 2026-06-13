@@ -1,0 +1,16 @@
+Source: r/riversidestate — Thread: "CS major advising — which professors for core classes?"
+URL: reddit.com/r/riversidestate/comments/cs_advising_2025
+
+u/cs_senior_22: For intro take Smith over Kim unless you hate lectures. Smith's exams match his slides; Kim's are random trivia. Smith midterm curved, final not — plan for that.
+
+u/algo_survivor: Garcia for 301 and 350 if you can handle proofs. She curves hard at the end. Her homework feedback is unmatched — seriously go to office hours with half-written proofs.
+
+u_pointer_pain: Nguyen for 240 is non-negotiable if you want industry prep. Brutal but you learn gdb. Study her debugging checklist before every exam. Final has a small curve only.
+
+u_fresh_advice: Don't take CS240 and CS301 same semester unless you're masochistic. Both have heavy projects due in finals week.
+
+u_grad_student_shadow: Smith office hours CS building 204 Tue 2-4. Garcia Wed 1-3 same building. Nguyen engineering lab 3B Wed 10-12.
+
+u_newbie_q: Is attendance required anywhere? Smith and Garcia cold-call — skip at your risk. Kim doesn't care. Nguyen demos tools in lecture that show up on finals.
+
+u_intern_bound: Best coding feedback ranking from my cohort: 1) Garcia homework proofs 2) Nguyen major projects 3) Smith labs. Kim is last — rubric scores only.

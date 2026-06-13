@@ -1,0 +1,12 @@
+Source: Rate My Professor — Professor Linh Nguyen, CS240 Systems Programming
+Rating: 3.9/5 | Difficulty: 4.2/5
+
+Review 1: Nguyen's CS240 is all C and memory management. Exams include debugging broken code on paper — you trace malloc/free bugs. Midterm is not curved; final gets a small curve (about 5 points) if class average drops below 70%.
+
+Review 2: To prepare for Nguyen's exams: redo every lab involving pointers, practice drawing stack diagrams, and memorize common segfault causes. She posts a "debugging checklist" PDF — literally study that document word for word.
+
+Review 3: Nguyen gives quick feedback on labs (rubric only, 24-hour turnaround) but deep feedback on the two major projects. Project 2 (shell implementation) comments are pages long if you submit early.
+
+Review 4: Office hours Wednesday 10am-noon in engineering lab 3B. Nguyen walks through your gdb session live. Best prep for the final is attending at least one OH session with your project code.
+
+Review 5: Lecture attendance matters — she demos gdb and valgrind in class and those tools appear on the final. Skipping lecture means learning gdb from YouTube the week before finals.

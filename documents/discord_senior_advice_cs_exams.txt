@@ -1,0 +1,15 @@
+Source: Riverside CS Discord — #senior-advice channel (exported thread, Spring 2025)
+
+msg1 (SeniorCapstone): Smith CS101 final tip — he allows one double-sided cheat sheet. Put loop syntax and common string methods on it. Final is not curved; midterm was.
+
+msg2 (SeniorCapstone): Smith CS201 final is 40% of grade and cumulative. Start reviewing in week 10. Midterm gets ~8 point curve usually.
+
+msg3 (proof_queen): Garcia curves whole course at end not per exam. CS301 midterm = sorting + recurrences. Final adds graphs + NP sketches.
+
+msg4 (systems_guy): Nguyen CS240 — memorize debugging checklist PDF. Final includes live gdb concepts from lecture demos. Small final curve (~5 pts) if class avg < 70%.
+
+msg5 (systems_guy): Nguyen midterm for 240 is NOT curved. Don't blow it thinking she'll bail you out like Garcia.
+
+msg6 (random_junior): Kim curves both MC exams in CS101 because averages sit at 68%. Easier exams but worse prep for CS201.
+
+msg7 (SeniorCapstone): If you want useful feedback on code, Garcia > Nguyen projects > Smith labs. Kim gives one-line rubrics.

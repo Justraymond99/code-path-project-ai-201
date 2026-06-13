@@ -1,0 +1,8 @@
+Source: Rate My Professor — Professor Maria Garcia, CS350 Theory of Computation
+Rating: 4.0/5 | Difficulty: 4.5/5
+
+Review 1: CS350 is Garcia's hardest class. Turing machines and decidability on the final destroyed our cohort. She curves at the end like CS301 — expect roughly a 10-point bump if scores cluster low.
+
+Review 2: Garcia's feedback on the Turing machine construction assignments is incredibly specific. She draws state diagrams on your PDF and emails it back. Best instructor for learning proofs if you put in office hour time.
+
+Review 3: Exams are closed book, no notes. The midterm is all regular languages and pumping lemma. Final is half TM reductions. Practice the reduction templates from lecture — she reuses the same reduction patterns.

@@ -1,0 +1,12 @@
+Source: Riverside CS Forum — "Which professor for algorithms — Garcia vs Patel?"
+URL: forum.riversidestate.edu/cs/which-algorithms-prof
+
+Post by year3_student: I took Garcia for CS301. Exams are proof-based. She curves at semester end — our class got a full letter grade bump. Homework feedback is insanely detailed; she marked every line of my induction proof.
+
+Reply by Patel_alum: Patel is more exam-focused, less homework. Garcia is better if you want to learn proofs deeply. Patel if you want lighter workload but his exams are unpredictable.
+
+Reply by year3_student: Garcia cold-calls in lecture. Slides are sparse — board notes are mandatory. Midterm scope: sorting algorithms and recurrence relations only.
+
+Reply by advisor_note: Official catalog does not list grading policies. Student reports: Garcia end-of-course curve common; Patel rarely curves.
+
+Reply by grad_ta: Garcia office hours Wed 1-3pm CS building. Bring draft proofs — she'll pre-grade them informally.

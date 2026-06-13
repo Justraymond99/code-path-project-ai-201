@@ -1,0 +1,14 @@
+Source: r/riversidestate — Thread: "Honest workload comparison — Smith vs Kim CS101, Garcia 301"
+URL: reddit.com/r/riversidestate/comments/cs_workload_compare
+
+u_balance_seeker: Kim CS101 = lower weekly effort, higher cram before MC exams. Smith = steady weekly problem sets + harder uncurved final. Pick your pain.
+
+u_proof_weary: Garcia CS301 homework is 6-8 hours weekly but her exam curve saves grades. Midterm is narrow scope (sorting + recurrences) — study homework solutions.
+
+u_systems_stress: Nguyen CS240 labs eat weekends. Exams aren't curved until final and only slightly. Her debugging checklist is basically an answer key for half the midterm.
+
+u_smith_fan: Smith attendance unofficially required — cold calls aren't in syllabus but he quizzes verbally. Missing lectures hurts on uncurved finals.
+
+u_data_point: Curving summary from last year: Smith midterm yes/final no (101 & 201). Kim both exams yes. Garcia end of course yes. Nguyen midterm no, small final curve maybe.
+
+u_feedback_rank: Coding feedback usefulness poll results: Garcia 42 votes, Nguyen 35, Smith 28, Kim 8.

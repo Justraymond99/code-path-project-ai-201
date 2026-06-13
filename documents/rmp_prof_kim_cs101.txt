@@ -1,0 +1,10 @@
+Source: Rate My Professor — Professor James Kim, CS101 Intro to Programming (alternate section)
+Rating: 3.2/5 | Difficulty: 2.0/5
+
+Review 1: Kim is easier than Smith's CS101 section but less organized. Exams are multiple choice and taken on the computer in lab — unusual format. Both midterm and final are curved because average scores stay around 68%.
+
+Review 2: Kim does not use the textbook at all. Everything is in short video modules he records. If you learn from videos better than lecture, Kim might fit you. Feedback on labs is one-line rubric scores — not useful if you want detailed comments.
+
+Review 3: Attendance is not tracked. Many students skip and watch recordings. Works until the final project — it's a full Flask app and Kim expects you to know material from weeks you skipped.
+
+Review 4: Kim's exams test memorization of syntax more than problem solving. Easier than Smith for students who cram flashcards. Harder if you want to build intuition — Smith's section is better for that.

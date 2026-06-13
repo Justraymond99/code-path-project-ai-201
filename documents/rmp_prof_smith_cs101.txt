@@ -1,0 +1,10 @@
+Source: Rate My Professor — Professor Alan Smith, CS101 Intro to Programming
+Rating: 4.2/5 | Difficulty: 2.5/5
+
+Review 1: Smith is one of the best intro professors. His exams are heavily based on lecture slides, not the textbook. Students consistently say attending every class matters more than doing the readings. Midterms are curved; finals are not.
+
+Review 2: CS101 with Smith is manageable if you go to lecture. He posts practice exams that are almost identical to the real midterm. The final is harder and not curved — several people failed because they assumed it would be like the midterm.
+
+Review 3: Smith gives useful feedback on weekly coding labs within 48 hours. Office hours are packed before exams but he stays late. Avoid skipping the first month — he covers Python basics fast and the midterm hits early (week 6).
+
+Review 4: Difficulty is fair. Smith's exams focus on tracing code and predicting output, not writing long programs from scratch. Bring a cheat sheet of syntax if he allows it — he announced in lecture that one double-sided page is OK for the final.

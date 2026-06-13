@@ -1,0 +1,8 @@
+Source: Rate My Professor — Professor Linh Nguyen, CS401 Operating Systems
+Rating: 4.1/5 | Difficulty: 4.0/5
+
+Review 1: CS401 continues Nguyen's style from CS240 — heavy on implementation details. Exams ask you to reason about scheduling algorithms and page tables with specific numbers. She curves the course at the end, not individual exams.
+
+Review 2: Nguyen's feedback on the thread scheduler project is the highlight. She runs your code against hidden tests and sends a diff of failing cases. Most useful project feedback in upper division CS.
+
+Review 3: Midterm covers synchronization only (mutexes, semaphores, deadlocks). Final adds virtual memory and file systems. Study her practice problems — she recycles problem structures yearly.

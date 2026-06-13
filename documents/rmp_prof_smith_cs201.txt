@@ -1,0 +1,8 @@
+Source: Rate My Professor — Professor Alan Smith, CS201 Data Structures
+Rating: 3.8/5 | Difficulty: 3.5/5
+
+Review 1: Smith teaches CS201 the same way as CS101 — lecture slides drive everything. Trees and graphs sections are brutal on the midterm. He curves the midterm by about 8 points historically; the final is not curved.
+
+Review 2: If you took CS101 with Smith you know the drill: show up, do the weekly problem sets, and use his posted practice exams. The final exam is cumulative and worth 40% — way more than CS101. Start reviewing linked lists in week 10.
+
+Review 3: Smith's office hours are Tuesday 2-4pm in the CS building room 204. He actually reads your code and suggests fixes — best feedback I got in the major so far. Problem sets are partner-optional but exams are solo.

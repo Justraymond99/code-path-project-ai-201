@@ -1,0 +1,10 @@
+Source: Rate My Professor — Professor Maria Garcia, CS301 Algorithms
+Rating: 4.5/5 | Difficulty: 4.0/5
+
+Review 1: Garcia is tough but fair. CS301 exams are proof-heavy — you need to know definitions and be able to write pseudocode for divide-and-conquer. She curves the entire course at the end (typically a full letter grade bump if the class average is below 75%).
+
+Review 2: Garcia gives the most detailed feedback on homework in the CS department. Every proof assignment comes back with line-by-line comments. Turn in drafts to office hours — she'll mark up your inductive step before it's due.
+
+Review 3: Midterm covers sorting and recurrence relations only. Final adds graph algorithms and NP-completeness sketches. She does not allow cheat sheets. Study the homework solutions she posts — exam questions mirror them.
+
+Review 4: Attendance is technically optional but Garcia cold-calls on proof techniques. Missing two weeks of lecture before the midterm is how people end up with a C. Her slides are minimal; you need to copy what she writes on the board.

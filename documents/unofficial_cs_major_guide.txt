@@ -1,0 +1,23 @@
+Source: Unofficial Riverside State CS Major Survival Guide (student wiki export)
+
+SECTION: Intro Sequence (CS101 / CS201)
+Smith teaches the flagship sections. His teaching philosophy: lecture slides are the textbook. Exams trace code and predict output — minimal write-from-scratch programming on tests. Midterms curved; finals generally not curved in CS101 and CS201. Smith's CS201 final counts 40% of the course grade.
+
+Kim teaches an alternate CS101 section with video modules instead of traditional lecture. Both midterm and final are computer-based multiple choice and historically curved (~68% class average). Lab feedback is rubric-only. Final project is a Flask application requiring material from all modules.
+
+SECTION: Core Theory (CS301 / CS350)
+Garcia teaches algorithms and theory. Known for end-of-semester course curves when class average falls below ~75%. CS301 midterm: sorting + recurrences. Final: graph algorithms + NP-completeness. CS350 final emphasizes Turing machines and decidability. Proof-heavy exams; no cheat sheets allowed.
+
+SECTION: Systems Track (CS240 / CS401)
+Nguyen runs systems courses. CS240 exams feature debugging C code on paper — pointer and malloc errors common. Study the posted debugging checklist PDF before every exam. Midterm not curved; final may get ~5 point curve if class average under 70%. Lecture demos of gdb and valgrind appear on finals.
+
+SECTION: Office Hours Quick Reference
+Smith: Tuesday 2-4pm, CS building room 204
+Garcia: Wednesday 1-3pm, CS building
+Nguyen: Wednesday 10am-noon, engineering lab 3B
+
+SECTION: Feedback Quality (student consensus)
+Most detailed homework feedback: Garcia (line-by-line proof comments)
+Best project feedback: Nguyen (hidden test diffs on OS and shell projects)
+Solid lab feedback within 48 hours: Smith
+Minimal feedback: Kim (one-line rubric on labs)
